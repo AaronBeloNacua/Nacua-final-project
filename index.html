@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The personal portfolio of Aaron Benedict B. Nacua, a BSIT student.">
+  <title>Aaron Nacua | Personal Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-[#101010] text-[#f3eee7]">
+  <header class="site-header">
+    <nav class="mx-auto flex max-w-6xl items-center justify-between px-6 py-5" aria-label="Main navigation">
+      <a class="brand" href="#home">AN<span>.</span></a>
+      <div class="hidden gap-7 text-sm text-[#b9b1a8] sm:flex">
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#skills">Skills</a>
+        <a class="nav-link" href="#projects">Projects</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </div>
+      <a class="top-link" href="#contact">LET'S CONNECT <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero mx-auto grid max-w-6xl items-center gap-12 px-6 py-20 md:grid-cols-[1.2fr_.8fr] md:py-28">
+      <div>
+        <p class="eyebrow"><span class="status-dot"></span> BSIT STUDENT · PORTFOLIO 2026</p>
+        <h1 class="mt-7 text-5xl font-extrabold leading-[1.04] tracking-[-.06em] sm:text-7xl">
+          A little bit<br>of <span class="accent-text">code.</span><br>A lot of curiosity.
+        </h1>
+        <p class="mt-7 max-w-xl text-base leading-8 text-[#b9b1a8] sm:text-lg">
+          Hi, I'm <strong class="text-[#f3eee7]">Aaron Benedict B. Nacua</strong> — a BSIT student learning to turn ideas into useful, thoughtful digital experiences.
+        </p>
+        <div class="mt-9 flex flex-wrap gap-3">
+          <a class="button-primary" href="#projects">VIEW MY WORK <span>↘</span></a>
+          <a class="button-secondary" href="#about">MORE ABOUT ME</a>
+        </div>
+      </div>
+      <div class="profile-frame">
+        <div class="profile-photo">
+          <img src="ADIE.JPG" alt="Portrait of Aaron Benedict B. Nacua" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+          <div class="photo-placeholder">
+            <span class="text-5xl">AN.</span>
+            <span class="mt-3 text-xs tracking-[.2em]">ADD YOUR PHOTO</span>
+            <span class="mt-1 text-xs text-[#8c8178]">images/profile.jpg</span>
+          </div>
+        </div>
+        <div class="photo-note"><span>01 / INTRODUCTION</span><span>
+      </div>
+    </section>
+
+    <section class="video-section border-y border-white/10">
+      <div class="mx-auto grid max-w-6xl gap-8 px-6 py-16 md:grid-cols-[.7fr_1.3fr] md:items-center">
+        <div>
+          <p class="eyebrow">A QUICK INTRO</p>
+          <h2 class="section-title mt-3">Thirty seconds<br>with me.</h2>
+          <p class="mt-4 max-w-sm text-sm leading-7 text-[#b9b1a8]">A short introduction and walkthrough of one project. Replace this placeholder with your recorded video before submitting.</p>
+        </div>
+        <div class="video-wrap">
+          <video controls preload="metadata" poster="images/video-poster.jpg">
+            <source src="videos/intro.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <p class="video-hint">Add your 30-second MP4 as <code>videos/intro.mp4</code>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="mx-auto max-w-6xl px-6 py-20 md:py-28">
+      <div class="section-heading">
+        <p class="eyebrow">02 / THE PERSON BEHIND THE SCREEN</p>
+        <h2 class="section-title">About <span class="accent-text">me.</span></h2>
+      </div>
+      <div class="mt-10 grid gap-10 md:grid-cols-2">
+        <p class="text-xl leading-9 text-[#e0d8cf]">I'm currently a second-year Bachelor of Science in Information Technology student. I'm building my foundation in web development and exploring how technology can make everyday tasks easier.</p>
+        <div class="space-y-5 text-sm leading-8 text-[#b9b1a8]">
+          <p>Outside of schoolwork, music is a big part of what inspires me. I enjoy guitar and exploring different sounds, especially rock and alternative music. That creative side also influences how I approach design: I like projects that have their own mood and personality.</p>
+          <p>I'm still learning, experimenting, and improving one project at a time. My goal is to keep building things that work well and feel like they belong to the people using them.</p>
+          
+        </div>
+      </div>
+      <div class="interest-strip mt-14">
+        <span>CURRENTLY INTO</span><span>GUITAR & MUSIC</span><span>WEB DESIGN</span><span>LEARNING BY BUILDING</span>
+      </div>
+    </section>
+
+    <section id="skills" class="bg-[#191817]">
+      <div class="mx-auto max-w-6xl px-6 py-20 md:py-24">
+        <p class="eyebrow">03 / WHAT I'M LEARNING</p>
+        <h2 class="section-title mt-3">Skills & <span class="accent-text">tools.</span></h2>
+        <div class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <article class="skill-card"><span class="skill-number">01</span><h3>FRONT-END</h3><p>HTML · CSS · Tailwind CSS</p><small>Building page structure, layouts and responsive interfaces.</small></article>
+          <article class="skill-card"><span class="skill-number">02</span><h3>DESIGN</h3><p>Figma · CSS Grid · Flexbox</p><small>Planning screen layouts and shaping a consistent visual style.</small></article>
+          <article class="skill-card"><span class="skill-number">03</span><h3>PRODUCTIVITY</h3><p>Microsoft Office · GitHub</p><small>Preparing school work, organizing files and learning version control.</small></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="mx-auto max-w-6xl px-6 py-20 md:py-28" data-dakpankaboi="ChatGPT">
+      <p class="eyebrow">04 / THINGS I'VE WORKED ON</p>
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <h2 class="section-title mt-3">Selected <span class="accent-text">projects.</span></h2>
+        <p class="max-w-xs text-sm leading-6 text-[#9f968d]">A few school projects and concepts that show what I've been learning.</p>
+      </div>
+      <div class="mt-12 grid gap-6 md:grid-cols-2">
+        <article class="project-card md:col-span-2">
+          <div class="project-art music-art">
+            <div class="music-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="art-label">01 — MUSIC / WEB DESIGN</span>
+            <strong>THE WORLD<br>OF MUSIC</strong>
+          </div>
+          <img class="project-photo" src="Screenshot 2026-12-09 084142.png" alt="The World of Music">
+          <div class="project-info">
+            <div><p class="project-type">HTML & CSS WEBSITE</p><h3>The World of Music</h3><p>A genre-based website featuring music categories such as Rock, Indie, Jazz, Funk, Pop, Classical and Hip-Hop. I worked on the layout, images, captions and hover effects.</p></div>
+            <div class="project-meta"><span>MY ROLE</span>Design & front-end<br><span>TOOLS</span>HTML · CSS · Grid</div>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-art campus-art"><span class="art-label">02 — CAMPUS / AI CONCEPT</span><div class="wifi-symbol">◉</div><strong>CAMPUS<br>HELP DESK</strong><span class="art-caption">WI-FI SUPPORT FLOW</span></div>
+          <div class="project-info stacked">
+            <p class="project-type">FIGMA PROTOTYPE CONCEPT</p><h3>Campus Wi-Fi Support</h3>
+            <p>A Tier 0 smart campus support scenario that guides a student through basic Wi-Fi troubleshooting before creating a support ticket when needed.</p>
+            <div class="project-meta"><span>MY ROLE</span>AI scenario & flow planning<br><span>TOOLS</span>Figma · AI prompt design</div>
+          </div>
+          <img class="project-photo" src="Screenshot 2026-12-09 141439.png" alt="Campus Help Desk">
+        </article>
+        <article class="project-card">
+          <div class="project-art database-art"><span class="art-label">03 — DATABASE / SCHOOL</span><div class="db-stack"><i></i><i></i><i></i></div><strong>STUDENT<br>RECORDS</strong><span class="art-caption">STUDENT INFORMATION SYSTEM</span></div>
+          <div class="project-info stacked">
+            <p class="project-type">DATABASE PROJECT</p><h3>Student Information System</h3>
+            <p>A database project concept for organizing student information and academic records in Microsoft Access. Update this description to match the features you have actually built.</p>
+            <div class="project-meta"><span>MY ROLE</span>Database design & development<br><span>TOOLS</span>Microsoft Access</div>
+          </div>
+          <img class="project-photo" src="Screenshot 2026-12-09 174215.png" alt="Student Records">
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+      <div class="mx-auto max-w-6xl px-6 py-20 md:py-24">
+        <p class="eyebrow">05 / SAY HELLO</p>
+        <h2 class="contact-title">Have an idea?<br><span class="accent-text">Let's talk.</span></h2>
+        <p class="mt-6 max-w-lg text-sm leading-7 text-[#b9b1a8]">I'm always open to learning, collaborating on student projects and meeting people who enjoy making things.</p>
+        <a class="email-link" href="mailto:YOUR-EMAIL@example.com">adinacua@gmail.com <span>↗</span></a>
+        <footer class="mt-20 flex flex-col justify-between gap-4 border-t border-white/10 pt-6 text-xs text-[#827a73] sm:flex-row">
+          <span>© 2026 AARON BENEDICT B. NACUA</span><span>MADE WITH HTML & TAILWIND CSS</span><a href="#home">BACK TO TOP ↑</a>
+        </footer>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
